@@ -1,0 +1,59 @@
+body{
+	font-family: calibri;
+	font-size: 18.66px;
+}
+
+#logo{
+	font-family: monospace;
+	font-size: 48px;
+	background-color: #ff3300;
+	color: #FFF;
+	text-align: center;
+	width: 5cm;
+}
+
+#buy-oranges {
+	font-size: 37.33px;
+}
+
+#small-desc{
+	font-size: 20.66px;
+	color: #1a0000;
+}
+
+#img-bag{
+	position: relative;
+}
+
+#main-img{
+	display: block; 
+	width: 50%;
+	left: auto;	
+	right: auto;
+}
+
+#side-img-1 side-img-2{
+	height: 48.5%;
+	width: 22.5%;
+	align: right;
+}
+
+.img-btns{
+	border: None;
+	text-decoration: None;
+	padding: None;
+	display: inline;
+	background-color: #E7E7E7;
+}
+
+#buttons{
+	display: flex;
+	flex-direction: row;
+	width: 97%;
+	align: center;
+	
+}
+
+#btns{
+
+}
