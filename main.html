@@ -1,0 +1,70 @@
+<html>
+	<head>
+		<title>Buy Oranges</title>
+		<meta char-set="UTF-8" />
+		<meta lang="en" />
+		<link rel="stylesheet" href="style.css" type="text/css" />
+		
+		<script>
+	function descReadMore() {
+		document.getElementById("desc-paragraph").innerHTML = "The orange is the fruit of various citrus species in the family Rutaceae; it primarily refers to Citrus × sinensis, which is also called sweet orange, to distinguish it from the related Citrus × aurantium, referred to as bitter orange. The sweet orange reproduces asexually (apomixis through nucellar embryony); varieties of sweet orange arise through mutations.The orange is a hybrid between pomelo (Citrus maxima) and mandarin (Citrus reticulata). The chloroplast genome, and therefore the maternal line, is that of pomelo. The sweet orange has had its full genome sequenced.The orange originated in a region encompassing Southern China, Northeast India, and Myanmar, and the earliest mention of the sweet orange was in Chinese literature in 314 BC. As of 1987, orange trees were found to be the most cultivated fruit tree in the world. Orange trees are widely grown in tropical and subtropical climates for their sweet fruit. The fruit of the orange tree can be eaten fresh, or pcesd for its juice or fragrant peel. As of 2012, sweet oranges accounted for approximately 70% of citrus production. In 2017, 73 million tonnes of oranges were grown worldwide, with Brazil producing 24% of the world total, followed by China and India.";
+		document.getElementById("desc-btn-read-state").innerHTML = "Read Less";
+		document.getElementById("desc-btn-read-state").setAttribute("onclick", "descReadLess()");
+		}
+
+	function descReadLess() {
+		document.getElementById("desc-paragraph").innerHTML = "The orange is the fruit of various citrus species in the family Rutaceae; it primarily refers to Citrus × sinensis, which is also called....";
+		document.getElementByid("desc-btn-read-state").innerHTML = "Read More";
+		document.getElementById("desc-btn-read-state").setAttribute("onclick", "descReadMore()");
+		}
+
+		</script>		
+	</head>
+
+<body>
+
+	<header id="logo">
+	Orange Seller
+	</header>
+
+	<div id="buy-oranges">
+	Buy Oranges 
+	</div>
+	
+	<br /> 
+
+	<div id="description">
+	Buy fresh oranges. Yummy Oranges!
+	</div>
+
+	<div id="img">
+	<img src="OrangeMain1.jpg" alt="Orange- Picture not available" id="main" class="imgs" />
+	<button type="button" class="img-btns"><img src="OrangeIMG2.jpg" alt="Orange- Picture not available" id="side-img-1" class="imgs" /></button>
+	<button type="button" class="img-btns"><img src="img3.jpg" alt="Orange- Picture not available" id="side-img-2" class="imgs" /></button>
+	</div> 
+
+	<div id="buttons">
+	<button type="button" id="buy-btn" class="btns" autofocus>Buy</button>
+	<button type="button" id="add-to-cart-btn" class="btns">Add To Cart<button>
+	<button type="button" id="wishlist-btn" class="btns">Wishlist<button>
+	</div>
+
+	<div id="price">
+	Price 25Rupees/Kg
+	</div>
+	
+	<br />
+	<section id="desc-feature-etc">
+	<div id="description" class="drpo-downs" ><span id="desc-heading" >Description</span>
+	<p id="desc-paragraph">
+	The orange is the fruit of various citrus species in the family Rutaceae; it primarily refers to Citrus × sinensis, which is also called....
+	</p>
+	<button id="desc-btn-read-state" class="desc-" type="button" onclick="descReadMore()">Read More</button>	
+	</div>
+	</section>
+
+	<br />
+	<footer>© All Rights Reserved.</footer>
+
+</body>
+</html>
